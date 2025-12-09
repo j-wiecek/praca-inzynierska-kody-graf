@@ -1,0 +1,11 @@
+tk
+qrcode
+opencv-python
+pillow
+requests
+python-whois
+dnspython
+cryptography
+scikit-learn
+pyzbar
+dotenv
